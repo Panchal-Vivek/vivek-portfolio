@@ -3,7 +3,7 @@ export const portfolio = {
   role: "Java Backend Developer",
   location: "Bengaluru, India",
   email: "YOUR_EMAIL@example.com",
-  phone: "+91XXXXXXXXXX",
+  phone: "+917019879170",
   github: "https://github.com/Panchal-Vivek",
   linkedin: "https://www.linkedin.com/",
   resume: "/VivekPanchal.pdf",
