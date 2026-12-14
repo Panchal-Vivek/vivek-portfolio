@@ -27,13 +27,13 @@ export default function Contact() {
               <Phone size={17} /> Call me
             </a>
 
-           <a
+          <a
             className="button button-primary"
             href={portfolio.resume}
             download="Vivek-Panchal-Resume.pdf"
             >
-  Download Resume <ArrowUpRight size={17} />
-</a>
+            Download Resume <ArrowUpRight size={17} />
+          </a>
           </div>
 
           <div className="contact-socials">

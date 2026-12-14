@@ -2,13 +2,13 @@ export const portfolio = {
   name: "Vivek Panchal",
   role: "Java Backend Developer",
   location: "Bengaluru, India",
-  email: "YOUR_EMAIL@example.com",
+  email: "panchalvivek049@example.com",
   phone: "+917019879170",
   github: "https://github.com/Panchal-Vivek",
-  linkedin: "https://www.linkedin.com/",
+  linkedin: "https://www.linkedin.com/in/vivek-panchal-77345b2a0",
   resume: "/VivekPanchal.pdf",
   about:
-    "I am a Computer Science and Engineering graduate from Alliance University, Bengaluru. I enjoy building reliable backend applications, designing REST APIs, and creating practical full-stack experiences. I am currently looking for opportunities to grow as a Java Backend or Full Stack Developer.",
+    "I am a Computer Science and Engineering graduate from Alliance University, Bengaluru. I enjoy building reliable backend applications, designing RESTful APIs, and developing practical full-stack solutions. I am passionate about solving real-world problems through technology and am currently seeking opportunities as a Java Backend or Full Stack Developer.",
   skills: [
     { name: "Java", category: "Backend" },
     { name: "Spring Boot", category: "Backend" },
@@ -40,7 +40,7 @@ export const portfolio = {
       description:
         "An interview practice application with session-based interview flow, REST endpoints, and answer evaluation.",
       technologies: ["Java", "Spring Boot", "REST APIs", "MySQL"],
-      link: "#"
+      link: "https://github.com/Panchal-Vivek/AI-POWEREDINTERVIEWSIMULATOR"
     },
     {
       number: "03",
