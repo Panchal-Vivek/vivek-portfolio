@@ -19,7 +19,7 @@ export const portfolio = {
     { name: "React", category: "Frontend" },
     { name: "JavaScript", category: "Frontend" },
     { name: "HTML & CSS", category: "Frontend" },
-    { name: "", category: "Programming" },
+    { name: "Java", category: "Programming" },
     { name: "Git & GitHub", category: "Tools" },
     { name: "Postman", category: "Tools" }
   ],
